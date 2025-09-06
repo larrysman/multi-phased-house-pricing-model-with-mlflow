@@ -1,0 +1,15 @@
+# GIT IGNORING FILES AND DIRECTORIES
+
+dir_and_files.py
+__pycache__/
+
+src/notebooks/mlruns/
+
+src/notebooks/house-pricing.ipynb
+
+src/data/
+src/models/
+src/__init__.py
+
+mlruns/
+mlartifacts/
